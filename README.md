@@ -129,8 +129,6 @@ docs/               report, connection diagrams, perfboard layout
 - [ ] SOS, roll call, offline detection tested
 - [ ] Voice memo and walkie-talkie tested
 - [ ] History survives power-off tested
-- [ ] Range measured: `[__ m, conditions]`
-- [ ] Battery life measured: `[__ h, cell capacity]`
 
 Tick the boxes you have actually tested. Known limits:
 
